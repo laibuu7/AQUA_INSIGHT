@@ -6,6 +6,9 @@ from filters import apply_dashboard_filters
 from charts import build_dashboard_charts
 
 st.set_page_config(page_title="AQUA INSIGHT", page_icon="💧", layout="wide")
+st.sidebar.markdown("## Laiba Kamran")
+st.sidebar.caption("AQUA INSIGHT | Project Developer")
+st.sidebar.divider()
 
 DATA_PATH = "data/water_potability_final.csv"
 
